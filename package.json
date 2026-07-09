@@ -1,0 +1,27 @@
+{
+  "name": "qihe",
+  "version": "1.0.0",
+  "private": true,
+  "description": "契合 — 产品官网 & APP 全栈项目",
+  "workspaces": [
+    "官网",
+    "APP",
+    "shared",
+    "server"
+  ],
+  "scripts": {
+    "web:dev": "npm run dev --workspace=官网",
+    "web:build": "npm run build --workspace=官网",
+    "app:ios": "npm run ios --workspace=APP",
+    "app:android": "npm run android --workspace=APP",
+    "server:dev": "npm run dev --workspace=server",
+    "server:build": "npm run build --workspace=server",
+    "lint": "eslint . --ext .ts,.tsx",
+    "format": "prettier --write \"**/*.{ts,tsx,json,css,md}\""
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "eslint": "^8.57.0",
+    "prettier": "^3.2.0"
+  }
+}
